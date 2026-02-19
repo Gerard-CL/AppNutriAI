@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MyApplicationdasd"
+rootProject.name = "AppNutriAI"
 include(":app")
  
